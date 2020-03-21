@@ -9,14 +9,14 @@ The link to the source code is [ICP Source Code](https://github.com/madhurisarda
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/mainActivity.PNG)
 * Virtual devices installed:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/virtualDevice.PNG)
-Output screens:
+## Output screens:
 Video available at [video](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/Video.webm)
-Login Page:
+* Login Page:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/loginPage.PNG)
-Login Page with credentails:
+* Login Page with credentails:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/loginPageWithCredentials.PNG)
-Home Page:
+* Home Page:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/logoutPage.PNG)
-Invalid Credentails:
+* Invalid Credentails:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/invalidCredentails.png)
 
