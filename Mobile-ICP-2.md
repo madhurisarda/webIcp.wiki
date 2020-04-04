@@ -4,7 +4,7 @@
 ## Source Code:
 The link to the source code is [ICP Source Code](https://github.com/madhurisarda/webIcp/tree/master/Mobile%20ICP-2/ICP2/app/src)
 ## Output screens:
-Video available at [video](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-1/Documentation/Video.webm)
+Video available at [video](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-2/Documentation/mobile_icp2.webm)
 * Login Page:
 ![](https://github.com/madhurisarda/webIcp/blob/master/Mobile%20ICP-2/Documentation/login.PNG)
 * Order selection:
