@@ -5,7 +5,7 @@ Implemented these:
 * Question: I am not feeling well. What should I do? 
 Answer: I can understand. 
 * Question: What time is it?
-Answer: The time is +<current time>
+Answer: The time is +current time
 * Question: What medicines should I take?
 Answer: I think you have a fever. Please take this medicine.
 ## Source Code:
