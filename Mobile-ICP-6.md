@@ -2,11 +2,11 @@
 ## Task:
 Create a Medical AssistantApplication in the following steps.
 Implemented these:
-* Question: I am not feeling well. What should I do? 
+* Question 1: I am not feeling well. What should I do? 
 Answer: I can understand. 
-* Question: What time is it?
+* Question 2: What time is it?
 Answer: The time is +current time
-* Question: What medicines should I take?
+* Question 3: What medicines should I take?
 Answer: I think you have a fever. Please take this medicine.
 ## Source Code:
 The link to the source code is [ICP Source Code](https://github.com/madhurisarda/webIcp/tree/master/Mobile%20ICP-6/Source/Mobile_Lesson6/SpeechToText)
